@@ -1,5 +1,5 @@
 # NyxNyxNyx.cs
-Mobile-API for nyxnyxnyx a companion app for DotA 2
+Mobile-API for [nyxnyxnyx](https://www.nyxnyxnyx.com/) a companion app for DotA 2
 
 ## Example
 ```cs
